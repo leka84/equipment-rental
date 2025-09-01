@@ -1,0 +1,43 @@
+@import "https://fonts.googleapis.com/css?family=Open+Sans";
+
+h1 {
+  text-transform: capitalize;
+  text-align: center;
+  padding: 50px;
+  font-family: 'Open Sans';
+}
+.container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  clear: both;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  font-family: 'Open Sans';
+  text-align: left;
+  font-size: 18px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+td {
+  font-size: 15px;
+}
+th {
+  background-color: #0e3042;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background-color: #ededed;
+}
+
+.red-color {
+  color: red;
+  font-weight: bold;
+}

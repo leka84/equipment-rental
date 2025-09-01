@@ -1,0 +1,25 @@
+<div class="container">
+  <h1>Colijn Inventory Table</h1>
+  <table>
+    <thead>
+      <tr>
+        <th>Article Number</th>
+        <th>Description</th>
+        <th>Warehouse Number</th>
+        <th>Quantity in Stock</th>
+        <th>Available Quantity</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of inventoryItems$ | async">
+        <td>{{ item.product_number }}</td>
+        <td>{{ item.product_description }}</td>
+        <td>{{ item.warehouse_number }}</td>
+        <td>{{ item.quantity_in_stock }}</td>
+        <td [ngClass]="item.available_quantity <= 0 ? 'red-color' : ''">{{ item.available_quantity <= 0 ? 'EMPTY' : item.available_quantity }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
